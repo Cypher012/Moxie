@@ -1,11 +1,5 @@
 # Moxie — Cold Email Outreach & Sequence Platform
 
-> **Project 1 of 2** — Portfolio build targeting SDR / Outbound Infrastructure roles.
-> Started: **July 2026** · Target ship date: **~Week 5 (late August 2026)**
->
-> 📄 **Landing page copy lives in [`landing-page-copy.md`](./landing-page-copy.md)** — paste-ready
-> headlines, feature blocks, FAQ, and in-app microcopy. This README is the build spec; that file
-> is what the visitor actually reads.
 
 ---
 
