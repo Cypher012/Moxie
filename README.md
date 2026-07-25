@@ -1,4 +1,4 @@
-# OutreachIQ — Cold Email Outreach & Sequence Platform
+# Moxie — Cold Email Outreach & Sequence Platform
 
 > **Project 1 of 2** — Portfolio build targeting SDR / Outbound Infrastructure roles.
 > Started: **July 2026** · Target ship date: **~Week 5 (late August 2026)**
@@ -11,7 +11,7 @@
 
 ## 1. About This Project
 
-**OutreachIQ** is a multi-tenant cold email outreach platform. A sales team uploads a list of
+**Moxie** is a multi-tenant cold email outreach platform. A sales team uploads a list of
 prospects, writes a personalized email sequence, and the system sends those emails on a schedule,
 tracks who opened and clicked, automatically stops following up with anyone who replies, and shows
 the team a dashboard of what's working.
@@ -37,7 +37,7 @@ That means the deliverable is not "a repo." It is:
 
 Describe it in one plain-English sentence, not a feature list:
 
-> "OutreachIQ — a tool for sales teams to run cold email campaigns. You upload your prospect
+> "Moxie — a tool for sales teams to run cold email campaigns. You upload your prospect
 > list, write the emails once, and it sends them out on a schedule and tracks who opened,
 > clicked, and replied — and stops emailing anyone who responds."
 

@@ -1,4 +1,4 @@
-# OutreachIQ — Landing Page Copy
+# Moxie — Landing Page Copy
 
 Paste-ready copy for the marketing site. Everything here is written for a **non-technical reader**
 — no jargon, benefit-led, plain English. Build the page top to bottom in this order.
@@ -13,7 +13,7 @@ Paste-ready copy for the marketing site. Everything here is written for a **non-
 ## Nav
 
 ```
-Logo: OutreachIQ
+Logo: Moxie
 
 Links:  How it works · Features · FAQ
 CTA:    Try the live demo
@@ -33,7 +33,7 @@ CTA:    Try the live demo
 
 **Subheadline**
 
-> OutreachIQ runs your outbound for you. Upload your prospect list, write your emails once, and
+> Moxie runs your outbound for you. Upload your prospect list, write your emails once, and
 > it sends them on a schedule, follows up automatically, and stops the moment someone replies.
 
 **Primary CTA:** `Try the live demo →`
@@ -94,7 +94,7 @@ Use capability stats from the demo account instead:
 > Set up a campaign in under five minutes
 
 **Step 1 — Upload your list**
-> Drop in a CSV of your prospects. OutreachIQ checks every email address, removes duplicates, and
+> Drop in a CSV of your prospects. Moxie checks every email address, removes duplicates, and
 > flags anything invalid before you send a single message.
 
 **Step 2 — Write your sequence**
@@ -102,7 +102,7 @@ Use capability stats from the demo account instead:
 > `{{company}}` and every prospect gets a personalised version automatically.
 
 **Step 3 — Hit launch**
-> Choose how many emails to send per day and when. OutreachIQ handles the rest — sending,
+> Choose how many emails to send per day and when. Moxie handles the rest — sending,
 > spacing, following up, and stopping when someone replies.
 
 *Each step gets a screenshot: the import wizard, the sequence builder, the launch review screen.*
@@ -148,7 +148,7 @@ Use capability stats from the demo account instead:
 
 **Body**
 
-> Around 70% of cold email replies come from follow-ups, not the first send. OutreachIQ lets you
+> Around 70% of cold email replies come from follow-ups, not the first send. Moxie lets you
 > map out the whole sequence up front — day 0, day 3, day 7 — and then runs it in the background
 > for every prospect independently. Someone imported today and someone imported last month are
 > both at exactly the right step.
@@ -191,7 +191,7 @@ Use capability stats from the demo account instead:
 ## FAQ
 
 **Do I need to install anything?**
-> No. OutreachIQ runs in your browser. The demo opens instantly with no signup.
+> No. Moxie runs in your browser. The demo opens instantly with no signup.
 
 **Can I use my own email address?**
 > Yes. You connect a verified sending domain, and emails go out from your address so replies land
@@ -215,7 +215,7 @@ Use capability stats from the demo account instead:
 ## Footer
 
 ```
-OutreachIQ — cold email outreach for small sales teams
+Moxie — cold email outreach for small sales teams
 
 Product:   How it works · Features · FAQ · Live demo
 Legal:     Privacy · Terms
@@ -234,10 +234,10 @@ looking for it.
 ## Page meta
 
 **Title tag**
-> OutreachIQ — Cold email outreach & follow-up automation
+> Moxie — Cold email outreach & follow-up automation
 
 **Meta description**
-> Upload your prospect list, write your emails once, and let OutreachIQ handle the sending,
+> Upload your prospect list, write your emails once, and let Moxie handle the sending,
 > follow-ups, and tracking. Stops automatically when someone replies.
 
 **OG image:** the hero dashboard screenshot with the headline overlaid.
